@@ -6,14 +6,20 @@
   "main": "dist/numberFormat.js",
   "module": "dist/numberFormat.js",
   "types": "dist/numberFormat.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "author": "Ru Chern Chong <hello@ruchern.dev>",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ruchernchong/number-format.git"
   },
-  "keywords": ["number", "format", "utility"],
+  "keywords": [
+    "number",
+    "format",
+    "utility"
+  ],
   "scripts": {
     "build": "rm -rf dist && tsc",
     "build:watch": "pnpm build --watch",
@@ -45,5 +51,16 @@
     "vite": "^6.0.11",
     "vitest": "4.1.6"
   },
-  "packageManager": "pnpm@11.1.2"
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "26.14.0",
+      "onFail": "download"
+    }
+  }
 }
